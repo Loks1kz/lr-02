@@ -1,0 +1,6 @@
+build/
+app
+*.exe
+*.o
+.vscode/
+.idea/
